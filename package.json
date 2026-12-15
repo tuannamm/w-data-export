@@ -81,6 +81,9 @@
         "dependsOn": [],
         "cache": false
       }
-    }
+    },
+    "implicitDependencies": [
+      "!w-file-management"
+    ]
   }
 }
